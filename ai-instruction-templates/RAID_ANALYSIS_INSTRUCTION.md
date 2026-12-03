@@ -1,8 +1,9 @@
 # Project instruction: raid performance analysis
 
-> As of 2026-11-15, matched to WCL Tool export **0.9.1**. New on
-> 2026-11-15: the survival timeline (section "Charts") for every report
-> about deaths or defensives, with hover details and an honest "ready".
+> As of 2026-12-03, matched to WCL Tool export **0.9.2** (same content as
+> 0.9.1, only sorted into subfolders). New on 2026-11-15: the survival
+> timeline (section "Charts") for every report about deaths or defensives,
+> with hover details and an honest "ready".
 > New since 0.8.5:
 > the section "Video, screenshots and plans" and the raid export in mode B
 > (`Raid__…__kicks.csv`, `…__dispels.csv`, and since 0.9.1
